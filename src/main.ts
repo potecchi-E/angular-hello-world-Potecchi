@@ -9,6 +9,7 @@ import { HelloWorld } from './app/hello-world/hello-world';
   template: `
     <h1>Welcome to {{ name }}!</h1>
     <app-hello-world></app-hello-world>
+    <p class="testo-nero">Questo è App</p>
   `,
 })
 export class App {
